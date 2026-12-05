@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d1b">
+  <meta name="description" content="Teleport Grid — a two-level sci-fi puzzle game. Jump between matching symbols, avoid blocked destinations and reach the exit.">
+  <title>Teleport Grid — A Spatial Puzzle</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Teleport Grid home"><span class="brand-mark">⌘</span><span>TELEPORT<span class="brand-accent"> GRID</span></span></a>
+      <div class="top-meta"><span class="live-dot"></span><span>PUZZLE SYSTEM ONLINE</span></div>
+    </header>
+    <section class="hero">
+      <div class="eyebrow">G0024 / SPATIAL REASONING</div>
+      <h1>Think in <span>two places.</span></h1>
+      <p>Step through matching symbols. Outsmart the grid. Find your way home.</p>
+    </section>
+    <section class="game-layout" aria-label="Game area">
+      <aside class="side-panel">
+        <div class="panel-label">MISSION STATUS</div>
+        <div class="level-display"><span id="level-number">01</span><div><strong id="level-name">First Contact</strong><small id="level-subtitle">LEARN THE GRID</small></div></div>
+        <div class="stat-grid">
+          <div class="stat"><small>SCORE</small><strong id="score">0000</strong></div>
+          <div class="stat"><small>MOVES</small><strong id="moves">00</strong></div>
+          <div class="stat"><small>TIME</small><strong id="timer">--:--</strong></div>
+          <div class="stat"><small>BEST</small><strong id="best">----</strong></div>
+        </div>
+        <div class="objective"><div class="panel-label">OBJECTIVE</div><p id="objective-text">Reach the glowing exit. Use matching portals to cross the grid.</p></div>
+        <div class="legend">
+          <div class="panel-label">GRID KEY</div>
+          <div><i class="key-dot player-key"></i> You</div>
+          <div><i class="key-dot portal-key"></i> Teleport pair</div>
+          <div><i class="key-dot wall-key"></i> Blocked tile</div>
+          <div><i class="key-dot exit-key"></i> Exit</div>
+        </div>
+        <button id="restart" class="button button-quiet" type="button">↻ &nbsp; RESTART LEVEL</button>
+      </aside>
+      <section class="board-panel">
+        <div class="board-top"><span><i class="live-dot"></i> LIVE GRID</span><span id="status-label">AWAITING INPUT</span></div>
+        <div class="canvas-wrap"><canvas id="game" width="800" height="600" aria-label="Teleport Grid game board. Use arrow keys or WASD to move." role="img"></canvas><div id="overlay" class="overlay hidden" aria-live="polite"><div class="overlay-card"><div id="overlay-icon" class="overlay-icon">✦</div><h2 id="overlay-title">LEVEL COMPLETE</h2><p id="overlay-message">You found the way through.</p><button id="overlay-button" class="button button-primary" type="button">NEXT LEVEL →</button></div></div></div>
+        <div class="board-footer"><span>GRID COORDINATES <b id="coordinates">04 : 06</b></span><span id="hint">FIND THE MATCHING SYMBOLS</span></div>
+      </section>
+    </section>
+    <section class="controls-row">
+      <div><div class="panel-label">MOVEMENT</div><div class="keycaps"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>or</span><kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd></div></div>
+      <div class="control-note"><span class="control-icon">◎</span><span>Walk into a portal to teleport.<br><b>Reach the exit to clear the level.</b></span></div>
+    </section>
+    <footer><span>TELEPORT GRID <span class="muted">/ G0024</span></span><span>BUILT FOR CURIOUS MINDS</span></footer>
+  </main>
+  <script src="game.js" defer></script>
+</body>
+</html>
