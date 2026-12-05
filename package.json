@@ -1,0 +1,1 @@
+{"name":"teleport-grid","version":"1.0.0","private":true,"description":"G0024 two-level HTML5 Canvas teleport puzzle","scripts":{"serve":"npx http-server .","check":"node --check game.js"},"license":"MIT"}
